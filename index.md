@@ -5,7 +5,7 @@ title: "Yang Hu's Website"
 description: "Yang Hu's mathematics homepage: writings, research, and academic activities."
 email: hu000841@umn.edu
 cv: assets/Yang_Hu_CV.pdf
-updated: November 25, 2026
+updated: November 30, 2026
 ---
 
 # Yang Hu (<span lang="zh-Hans" style="font-family: SimSun, 'Songti SC', STSong, 'Noto Serif CJK SC', serif; font-weight: normal;">胡洋</span>)
@@ -59,9 +59,9 @@ Jump to:
 
   Motivated by Howe's questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
 
-- **The oscillator semigroup approach to the Gurevich–Howe conjecture.** In preparation.
+- **Oscillator Semigroups and the Gurevich–Howe Conjectures.** Preprint, 2026.
 
-  This project uses oscillator semigroups to study the Gurevich–Howe rank agreement and exhaustion problems for finite symplectic groups, relating U-rank, occurrence in Weil representations, and the eta correspondence.
+  Using the oscillator semigroup and the rank filtration of the group algebra, this paper proves the Gurevich–Howe rank and exhaustion theorems for finite symplectic groups. For each $0 < k < n$, it identifies the rank-$k$ corner algebra cut out by a Siegel character with the group algebra of the corresponding orthogonal group, and describes first occurrence in each orthogonal Witt tower through the defect of the associated multiplicity module. It constructs explicit intertwiners between distinct Witt towers, exhibits a rank-$(n-1)$ constituent whose first occurrence is in dimension $n+2$, and proves the rank–level formula for finite unitary groups of odd characteristic, allowing determinant twists.
 
 ---
 
