@@ -55,7 +55,7 @@ Jump to:
 
 ## Research
 
-- **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers.pdf)** Preprint, 2026.
+- **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers_2026.pdf)** Preprint, 2026.
 
   Motivated by Howe’s questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
 
