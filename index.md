@@ -14,7 +14,7 @@ updated: November 30, 2026
 
 ## CV
 
-<p style="font-style: normal;">This is my <a href="{{ page.cv | relative_url }}?v=4561e2be827e" style="font-style: normal; text-decoration: underline;">CV</a></p>
+<p style="font-style: normal;">This is my <a href="{{ page.cv | relative_url }}?v=ec5d66a03f87" style="font-style: normal; text-decoration: underline;">CV</a></p>
 
 I am interested in representation theory and its connections with number theory and algebraic geometry.
 
