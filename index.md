@@ -57,7 +57,7 @@ Jump to:
 
 - **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers.pdf)** Preprint, 2026.
 
-  We classify the finite-dimensional simple modules of oscillator centralizers attached to reductive dual pairs over finite fields of odd characteristic, parametrizing them by a scalar character, a reduction defect, and an irreducible representation of the corresponding local group. We derive explicit restriction and branching formulas for the associated Weil lifts, describe first occurrence in type I Witt towers, and determine the action kernel for type II pairs.
+  We classify the finite-dimensional simple modules of oscillator centralizers over finite fields of odd characteristic, parametrized by scalar characters, reduction defects, and irreducible representations of the corresponding local groups. We derive explicit restriction formulas for the associated Weil lifts, describe first occurrence in type I Witt towers, and determine the type II action kernel.
 
 - **[Oscillator Semigroups and the Gurevich–Howe Conjectures.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
 
