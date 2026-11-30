@@ -57,11 +57,11 @@ Jump to:
 
 - **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers.pdf)** Preprint, 2026.
 
-  We classify the finite-dimensional simple modules of oscillator centralizers over finite fields of odd characteristic, parametrized by scalar characters, reduction defects, and irreducible representations of the corresponding local groups. We derive explicit restriction formulas for the associated Weil lifts, describe first occurrence in type I Witt towers, and determine the type II action kernel.
+  Motivated by Howe’s questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
 
 - **[Oscillator Semigroups and the Gurevich–Howe Conjectures.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
 
-  This paper uses the oscillator semigroup and rank quotients of the group algebra to prove the Gurevich–Howe rank and exhaustion theorems for finite symplectic groups. It identifies the rank-k corner algebra for 0 < k < n with the group algebra of the corresponding orthogonal group, describes first occurrence and intertwiners across orthogonal Witt towers, and proves the rank–level formula for finite unitary groups of odd characteristic with determinant twists allowed.
+  We prove the Gurevich-Howe rank and exhaustion theorems for finite symplectic groups using the oscillator semigroup. For 0 < k < n, we identify the rank-k corner algebra with the group algebra of the corresponding orthogonal group, describe first occurrence and intertwiners across Witt towers, and establish a rank-level formula for finite unitary groups of odd characteristic.
 
 ---
 
