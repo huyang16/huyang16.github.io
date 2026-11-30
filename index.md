@@ -59,9 +59,9 @@ Jump to:
 
   Motivated by Howe’s questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
 
-- **[Oscillator Semigroups and the Gurevich-Howe Conjectures.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
+- **[Oscillator Semigroups and the Conjectures of Gurevich and Howe.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
 
-  We prove the Gurevich-Howe rank and exhaustion theorems for finite symplectic groups via the oscillator semigroup. We identify each intermediate-rank corner algebra with the group algebra of the corresponding orthogonal group, describe first occurrence and intertwiners across Witt towers, and establish a rank-level formula for finite unitary groups of odd characteristic.
+  We prove the rank and exhaustion theorems of Gurevich and Howe for finite symplectic groups using the oscillator semigroup. We identify each corner algebra of intermediate rank with the group algebra of the corresponding orthogonal group, describe first occurrence and intertwiners across Witt towers, and establish a formula relating rank and level for finite unitary groups of odd characteristic.
 
 ---
 
