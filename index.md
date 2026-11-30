@@ -61,7 +61,7 @@ Jump to:
 
 - **[Oscillator Semigroups and the Gurevich–Howe Conjectures.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
 
-  Using the oscillator semigroup and the rank filtration of the group algebra, this paper proves the Gurevich–Howe rank and exhaustion theorems for finite symplectic groups. For each integer k with 0 < k < n, it identifies the rank-k corner algebra cut out by a Siegel character with the group algebra of the corresponding orthogonal group, and describes first occurrence in each orthogonal Witt tower through the defect of the associated multiplicity module. It constructs explicit intertwiners between distinct Witt towers, exhibits a constituent of rank n−1 whose first occurrence is in dimension n+2, and proves the rank–level formula for finite unitary groups of odd characteristic, with determinant twists allowed.
+  This paper uses the oscillator semigroup and rank quotients of the group algebra to prove the Gurevich–Howe rank and exhaustion theorems for finite symplectic groups. It identifies the rank-k corner algebra for 0 < k < n with the group algebra of the corresponding orthogonal group, describes first occurrence and intertwiners across orthogonal Witt towers, and proves the rank–level formula for finite unitary groups of odd characteristic with determinant twists allowed.
 
 ---
 
