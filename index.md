@@ -55,9 +55,9 @@ Jump to:
 
 ## Research
 
-- **[Oscillator centralizer over finite field: Irreducible representations and branching.](/assets/Oscillator_Centralizers.pdf)** Preprint, 2026.
+- **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers.pdf)** Preprint, 2026.
 
-  Motivated by Howe's questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
+  We classify the finite-dimensional simple modules of oscillator centralizers attached to reductive dual pairs over finite fields of odd characteristic, parametrizing them by a scalar character, a reduction defect, and an irreducible representation of the corresponding local group. We derive explicit restriction and branching formulas for the associated Weil lifts, describe first occurrence in type I Witt towers, and determine the action kernel for type II pairs.
 
 - **[Oscillator Semigroups and the Gurevich–Howe Conjectures.](/assets/GH_Conj%20%285%29.pdf)** Preprint, 2026.
 
