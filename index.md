@@ -31,6 +31,8 @@ Jump to:
 
 ## Writings
 
+- [Notes on intersection theory.](/assets/Intersection_Theory.pdf)
+
 - {: #abelian-finite-fields} [Abelian varieties over finite fields.](https://drive.google.com/file/d/16v6srhJhKP-dbE84ghbRuIaM8eVpW9Bm/view?usp=drive_link) Expository notes on Prof. Ananth Shankar's lectures at the Arithmetic and Algebraic Geometry Bootcamp, Northwestern University, 2026. An introduction to abelian varieties over finite fields, emphasizing CM abelian varieties and Grothendieck–Messing deformation theory.
 
 - {: #galois-representations} [On Galois representations.](https://drive.google.com/file/d/1xqiKAEn0mt98e3qUyMpAXlZIqb8mTxhA/view?usp=sharing) Term paper for Number Theory (MATH 254A) at UC Berkeley, under the guidance of Prof. Sug Woo Shin, Fall 2025.
