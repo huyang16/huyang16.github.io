@@ -14,7 +14,7 @@ updated: November 30, 2026
 
 ## CV
 
-<p style="font-style: normal;">This is my <a href="{{ page.cv | relative_url }}?v=ec5d66a03f87" style="font-style: normal; text-decoration: underline;">CV</a></p>
+<p style="font-style: normal;">This is my <a href="{{ page.cv | relative_url }}?v=ec1aaba92f94" style="font-style: normal; text-decoration: underline;">CV</a></p>
 
 I am interested in representation theory and its connections with number theory and algebraic geometry.
 
@@ -31,7 +31,7 @@ Jump to:
 
 ## Writings
 
-- [Notes on intersection theory.](/assets/Intersection_Theory.pdf)
+- [Notes on intersection theory.](/assets/Intersection_Theory.pdf) Expository notes on intersection theory, with detailed proofs of results from Appendix A of Hartshorne's *Algebraic Geometry*. Based on reading with Prof. Alexander Voronov during MATH 8253.
 
 - {: #abelian-finite-fields} [Abelian varieties over finite fields.](https://drive.google.com/file/d/16v6srhJhKP-dbE84ghbRuIaM8eVpW9Bm/view?usp=drive_link) Expository notes on Prof. Ananth Shankar's lectures at the Arithmetic and Algebraic Geometry Bootcamp, Northwestern University, 2026. An introduction to abelian varieties over finite fields, emphasizing CM abelian varieties and Grothendieck–Messing deformation theory.
 
