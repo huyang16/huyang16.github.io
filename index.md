@@ -49,7 +49,7 @@ Jump to:
 
 ### Resources
 
-- [Finite-field Howe duality.](https://drive.google.com/file/d/1H1Y563ih03zAxRfPeHQhzHEU8mwvkkrx/view?usp=sharing) An English translation generated with ChatGPT of *Correspondance de Howe pour les groupes réductifs sur les corps finis*.
+- [Finite-field Howe correspondence.](https://drive.google.com/file/d/1H1Y563ih03zAxRfPeHQhzHEU8mwvkkrx/view?usp=sharing) An English translation generated with ChatGPT of *Correspondance de Howe pour les groupes réductifs sur les corps finis*.
 
 ---
 
