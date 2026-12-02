@@ -5,7 +5,7 @@ title: "Yang Hu's Website"
 description: "Yang Hu's mathematics homepage: writings, research, and academic activities."
 email: hu000841@umn.edu
 cv: assets/Yang_Hu_CV.pdf
-updated: November 30, 2026
+updated: December 1, 2026
 ---
 
 # Yang Hu (<span lang="zh-Hans" style="font-family: SimSun, 'Songti SC', STSong, 'Noto Serif CJK SC', serif; font-weight: normal;">胡洋</span>)
@@ -57,7 +57,7 @@ Jump to:
 
 ## Research
 
-- **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers_2026.pdf)** Preprint, 2026.
+- **[Oscillator Centralizers over Finite Fields: Irreducible Representations and Branching.](/assets/Oscillator_Centralizers_2026.pdf?v=2a0d50f1885e)** Preprint, 2026.
 
   Motivated by Howe’s questions, this preprint classifies irreducible representations of oscillator centralizers over finite fields of odd characteristic and gives explicit branching formulas using Harish-Chandra induction and Hecke algebras. These formulas describe the constituents and multiplicities of the corresponding big theta lifts.
 
