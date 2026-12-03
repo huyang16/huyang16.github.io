@@ -41,7 +41,7 @@ Jump to:
 
 - [Representation theory of reductive p-adic groups.](/assets/Reductive_p_adic_Groups.pdf) Notes taken during Prof. Dihua Jiang's topics course in spring 2026.
 
-- [Notes on local theta correspondence.](/assets/Notes_on_Local_Theta_Correspondence.pdf) Expository notes from reading with Prof. Dihua Jiang.
+- [Notes on the Weil representation.](/assets/Notes_on_Local_Theta_Correspondence.pdf) Expository notes from reading with Prof. Dihua Jiang.
 
 - {: #period-rings} [Period rings.](https://drive.google.com/file/d/1C9g1qAAOBA9MCHdIpE2mCjM28UX_oNui/view?usp=sharing) Short wrap-up notes from the Berkeley Directed Reading Program, Fall 2025, on the construction of de Rham and crystalline period rings.
 
